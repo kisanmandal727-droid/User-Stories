@@ -1,4 +1,4 @@
-#User Stories and Acceptance Criteria
+# User Stories and Acceptance Criteria
 
 ## Student Activity Management System
 
