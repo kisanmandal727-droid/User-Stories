@@ -141,6 +141,3 @@ This board shows the planned starting point. The Must stories (US-01 to US-06) a
 - Rejection reasons are shown to the student. Reports show totals for the selected events or date range.
 
 ---
-
-**Deliverables included:** Stakeholders, eight user stories with priorities, acceptance criteria for all eight stories, DoR and DoD checklists, and an Agile board mapping.
-
