@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="960" viewBox="0 0 1600 960" role="img" aria-labelledby="title desc">
+  <title id="title">Student Activity Management System - Agile board</title>
+  <desc id="desc">Initial planning board with eight user stories: six Must stories in To Do and two Should stories in Backlog. In Progress, Review, and Done are empty.</desc>
+  <defs>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102a43" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="960" fill="#f4f7fb"/>
+  <text x="40" y="52" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#17324d">Student Activity Management System</text>
+  <text x="40" y="83" font-family="Arial, sans-serif" font-size="16" fill="#526579">Initial planning snapshot · Must stories are queued for the first release; Should stories remain in the backlog.</text>
+  <rect x="1228" y="32" width="330" height="42" rx="21" fill="#e8eef7"/>
+  <circle cx="1251" cy="53" r="6" fill="#55708b"/>
+  <text x="1266" y="59" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#42576b">No implementation claimed</text>
+
+  <!-- Backlog -->
+  <g>
+    <rect x="32" y="122" width="288" height="796" rx="14" fill="#eaf0f7" stroke="#d7e0ea"/>
+    <rect x="32" y="122" width="288" height="58" rx="14" fill="#dce7f2"/>
+    <rect x="32" y="165" width="288" height="15" fill="#dce7f2"/>
+    <text x="52" y="158" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#27445f">Backlog</text>
+    <rect x="276" y="138" width="28" height="27" rx="13" fill="#fff"/>
+    <text x="290" y="157" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#526579">2</text>
+    <g filter="url(#shadow)">
+      <rect x="46" y="198" width="260" height="116" rx="10" fill="#fff"/>
+      <rect x="46" y="198" width="5" height="116" rx="3" fill="#7a69c7"/>
+      <text x="64" y="225" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#6c5cb2">US-07</text>
+      <rect x="246" y="208" width="45" height="22" rx="11" fill="#efeafd"/>
+      <text x="268" y="223" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#6554aa">SHOULD</text>
+      <text x="64" y="251" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#20364a">Participation status</text>
+      <text x="64" y="276" font-family="Arial, sans-serif" font-size="13" fill="#526579">Student views event requests</text>
+      <text x="64" y="295" font-family="Arial, sans-serif" font-size="13" fill="#526579">and decision history.</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="46" y="328" width="260" height="116" rx="10" fill="#fff"/>
+      <rect x="46" y="328" width="5" height="116" rx="3" fill="#7a69c7"/>
+      <text x="64" y="355" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#6c5cb2">US-08</text>
+      <rect x="246" y="338" width="45" height="22" rx="11" fill="#efeafd"/>
+      <text x="268" y="353" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#6554aa">SHOULD</text>
+      <text x="64" y="381" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#20364a">Participation reports</text>
+      <text x="64" y="406" font-family="Arial, sans-serif" font-size="13" fill="#526579">Coordinator reviews status</text>
+      <text x="64" y="425" font-family="Arial, sans-serif" font-size="13" fill="#526579">totals by event or period.</text>
+    </g>
+  </g>
+
+  <!-- To Do -->
+  <g>
+    <rect x="336" y="122" width="288" height="796" rx="14" fill="#eaf0f7" stroke="#d7e0ea"/>
+    <rect x="336" y="122" width="288" height="58" rx="14" fill="#dce7f2"/>
+    <rect x="336" y="165" width="288" height="15" fill="#dce7f2"/>
+    <text x="356" y="158" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#27445f">To Do</text>
+    <rect x="580" y="138" width="28" height="27" rx="13" fill="#fff"/>
+    <text x="594" y="157" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#526579">6</text>
+    <g filter="url(#shadow)">
+      <rect x="350" y="192" width="260" height="108" rx="10" fill="#fff"/>
+      <rect x="350" y="192" width="5" height="108" rx="3" fill="#167d8d"/>
+      <text x="368" y="219" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#167d8d">US-01</text>
+      <rect x="558" y="202" width="43" height="22" rx="11" fill="#e4f4f5"/>
+      <text x="579" y="217" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#126d7a">MUST</text>
+      <text x="368" y="247" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#20364a">Student registration</text>
+      <text x="368" y="274" font-family="Arial, sans-serif" font-size="13" fill="#526579">Create an account with a</text>
+      <text x="368" y="292" font-family="Arial, sans-serif" font-size="13" fill="#526579">unique institutional email.</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="350" y="311" width="260" height="108" rx="10" fill="#fff"/>
+      <rect x="350" y="311" width="5" height="108" rx="3" fill="#167d8d"/>
+      <text x="368" y="338" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#167d8d">US-02</text>
+      <rect x="558" y="321" width="43" height="22" rx="11" fill="#e4f4f5"/>
+      <text x="579" y="336" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#126d7a">MUST</text>
+      <text x="368" y="366" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#20364a">Secure sign-in</text>
+      <text x="368" y="393" font-family="Arial, sans-serif" font-size="13" fill="#526579">Protect personal account</text>
+      <text x="368" y="411" font-family="Arial, sans-serif" font-size="13" fill="#526579">and participation details.</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="350" y="430" width="260" height="108" rx="10" fill="#fff"/>
+      <rect x="350" y="430" width="5" height="108" rx="3" fill="#167d8d"/>
+      <text x="368" y="457" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#167d8d">US-03</text>
+      <rect x="558" y="440" width="43" height="22" rx="11" fill="#e4f4f5"/>
+      <text x="579" y="455" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#126d7a">MUST</text>
+      <text x="368" y="485" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#20364a">Browse upcoming events</text>
+      <text x="368" y="512" font-family="Arial, sans-serif" font-size="13" fill="#526579">Search and filter published</text>
+      <text x="368" y="530" font-family="Arial, sans-serif" font-size="13" fill="#526579">events of interest.</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="350" y="549" width="260" height="108" rx="10" fill="#fff"/>
+      <rect x="350" y="549" width="5" height="108" rx="3" fill="#167d8d"/>
+      <text x="368" y="576" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#167d8d">US-04</text>
+      <rect x="558" y="559" width="43" height="22" rx="11" fill="#e4f4f5"/>
+      <text x="579" y="574" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#126d7a">MUST</text>
+      <text x="368" y="604" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#20364a">Request a place</text>
+      <text x="368" y="631" font-family="Arial, sans-serif" font-size="13" fill="#526579">Submit a single pending</text>
+      <text x="368" y="649" font-family="Arial, sans-serif" font-size="13" fill="#526579">participation request.</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="350" y="668" width="260" height="108" rx="10" fill="#fff"/>
+      <rect x="350" y="668" width="5" height="108" rx="3" fill="#167d8d"/>
+      <text x="368" y="695" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#167d8d">US-05</text>
+      <rect x="558" y="678" width="43" height="22" rx="11" fill="#e4f4f5"/>
+      <text x="579" y="693" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#126d7a">MUST</text>
+      <text x="368" y="723" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#20364a">Create and publish events</text>
+      <text x="368" y="750" font-family="Arial, sans-serif" font-size="13" fill="#526579">Maintain accurate event</text>
+      <text x="368" y="768" font-family="Arial, sans-serif" font-size="13" fill="#526579">details and capacity.</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="350" y="787" width="260" height="108" rx="10" fill="#fff"/>
+      <rect x="350" y="787" width="5" height="108" rx="3" fill="#167d8d"/>
+      <text x="368" y="814" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#167d8d">US-06</text>
+      <rect x="558" y="797" width="43" height="22" rx="11" fill="#e4f4f5"/>
+      <text x="579" y="812" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#126d7a">MUST</text>
+      <text x="368" y="842" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#20364a">Review requests</text>
+      <text x="368" y="869" font-family="Arial, sans-serif" font-size="13" fill="#526579">Approve or reject and</text>
+      <text x="368" y="887" font-family="Arial, sans-serif" font-size="13" fill="#526579">notify the student.</text>
+    </g>
+  </g>
+
+  <!-- In Progress -->
+  <g>
+    <rect x="640" y="122" width="288" height="796" rx="14" fill="#eaf0f7" stroke="#d7e0ea"/>
+    <rect x="640" y="122" width="288" height="58" rx="14" fill="#dce7f2"/>
+    <rect x="640" y="165" width="288" height="15" fill="#dce7f2"/>
+    <text x="660" y="158" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#27445f">In Progress</text>
+    <rect x="884" y="138" width="28" height="27" rx="13" fill="#fff"/>
+    <text x="898" y="157" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#526579">0</text>
+    <text x="784" y="540" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#7d8ea0">No stories yet</text>
+  </g>
+
+  <!-- Review -->
+  <g>
+    <rect x="944" y="122" width="288" height="796" rx="14" fill="#eaf0f7" stroke="#d7e0ea"/>
+    <rect x="944" y="122" width="288" height="58" rx="14" fill="#dce7f2"/>
+    <rect x="944" y="165" width="288" height="15" fill="#dce7f2"/>
+    <text x="964" y="158" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#27445f">Review</text>
+    <rect x="1188" y="138" width="28" height="27" rx="13" fill="#fff"/>
+    <text x="1202" y="157" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#526579">0</text>
+    <text x="1088" y="540" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#7d8ea0">No stories yet</text>
+  </g>
+
+  <!-- Done -->
+  <g>
+    <rect x="1248" y="122" width="288" height="796" rx="14" fill="#eaf0f7" stroke="#d7e0ea"/>
+    <rect x="1248" y="122" width="288" height="58" rx="14" fill="#dce7f2"/>
+    <rect x="1248" y="165" width="288" height="15" fill="#dce7f2"/>
+    <text x="1268" y="158" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#27445f">Done</text>
+    <rect x="1492" y="138" width="28" height="27" rx="13" fill="#fff"/>
+    <text x="1506" y="157" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#526579">0</text>
+    <text x="1392" y="540" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#7d8ea0">No stories yet</text>
+  </g>
+
+  <text x="40" y="944" font-family="Arial, sans-serif" font-size="13" fill="#62778b">Board status is illustrative for the assignment planning exercise. Stories move to Done only after meeting the team's Definition of Done.</text>
+</svg>
+
