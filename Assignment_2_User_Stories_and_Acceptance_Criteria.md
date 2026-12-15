@@ -1,4 +1,4 @@
-# Assignment 2: User Stories and Acceptance Criteria
+#User Stories and Acceptance Criteria
 
 ## Student Activity Management System
 
