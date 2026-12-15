@@ -125,6 +125,8 @@ A user story is considered complete when these points are checked:
 
 This board shows the planned starting point. The Must stories (US-01 to US-06) are placed in `To Do`. The Should stories (US-07 and US-08) are kept in `Backlog`. No stories are marked as in progress, under review, or completed because the features have not been shown as implemented.
 
+![Agile board mapping for the Student Activity Management System](Assignment_2_Agile_Board.svg)
+
 | Backlog | To Do | In Progress | Review | Done |
 |---|---|---|---|---|
 | US-07: Participation status; US-08: Reports | US-01: Registration; US-02: Login; US-03: Browse events; US-04: Apply for an event; US-05: Publish events; US-06: Review requests | No stories yet | No stories yet | No stories yet |
